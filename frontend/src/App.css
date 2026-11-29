@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #0f1115;
+  color: #f2f2f2;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  text-align: center;
+  padding: 1.5rem 1rem 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+}
+
+.tagline {
+  margin: 0.25rem 0 0;
+  color: #9aa0ab;
+}
+
+.model-status {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: #6ea8fe;
+}
+
+.model-status-warn {
+  color: #f0ad4e;
+}
+
+.conversation {
+  flex: 1;
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+@media (max-width: 720px) {
+  .conversation {
+    flex-direction: column;
+  }
+}
+
+.side {
+  flex: 1;
+  background: #171a21;
+  border: 1px solid #262b35;
+  border-radius: 16px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.side h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.1rem;
+}
+
+.mic-button {
+  align-self: flex-start;
+  background: #2451ff;
+  color: white;
+  border: none;
+  border-radius: 999px;
+  padding: 0.6rem 1.25rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.mic-button:hover {
+  background: #1c3fd6;
+}
+
+.mic-button.listening {
+  background: #d6334c;
+  animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(214, 51, 76, 0.5); }
+  70% { box-shadow: 0 0 0 10px rgba(214, 51, 76, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(214, 51, 76, 0); }
+}
+
+.status {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #f0ad4e;
+}
+
+.live {
+  margin: 0;
+  font-style: italic;
+  color: #7c8190;
+  min-height: 1.2em;
+}
+
+.transcript-block {
+  background: #0f1115;
+  border-radius: 10px;
+  padding: 0.75rem;
+}
+
+.transcript-block h4 {
+  margin: 0 0 0.35rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6b7280;
+}
+
+.transcript-block p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.transcript-block.incoming {
+  border: 1px solid #2451ff33;
+}

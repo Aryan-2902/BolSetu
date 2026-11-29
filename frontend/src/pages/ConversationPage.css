@@ -1,0 +1,30 @@
+.conversation-page {
+  padding: var(--space-12) 0 var(--space-16);
+}
+
+.conversation-status {
+  text-align: center;
+  min-height: 1.5em;
+  margin-bottom: var(--space-6);
+}
+
+.model-status {
+  margin: 0;
+  font-size: var(--font-size-sm);
+  color: var(--color-accent-b);
+}
+
+.model-status-warn {
+  color: var(--color-warn);
+}
+
+.conversation-grid {
+  display: flex;
+  gap: var(--space-6);
+}
+
+@media (max-width: 768px) {
+  .conversation-grid {
+    flex-direction: column;
+  }
+}
